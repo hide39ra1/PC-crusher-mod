@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:blue_ice"
+    },
+    "title": {
+      "translate": "advancements.pc_crusher.landmarks.cave.title"
+    },
+    "description": {
+      "translate": "advancements.pc_crusher.landmarks.cave.description"
+    }
+  },
+  "parent": "pc_crusher:landmarks/root",
+  "criteria": {
+    "seen_doukutu_1": {
+      "trigger": "minecraft:impossible"
+    },
+    "seen_doukutu_2": {
+      "trigger": "minecraft:impossible"
+    },
+    "contact": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "seen_doukutu_1",
+      "seen_doukutu_2"
+    ],
+    [
+      "contact"
+    ]
+  ]
+}

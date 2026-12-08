@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#minecraft:is_overworld",
+  "features": "pc_crusher:spawn_island",
+  "step": "top_layer_modification"
+}

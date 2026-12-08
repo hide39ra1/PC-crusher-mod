@@ -1,0 +1,12 @@
+{
+  "advancements.pc_crusher.landmarks.root.title": "World Above the Clouds",
+  "advancements.pc_crusher.landmarks.root.description": "Explore the landmarks on the floating island.",
+  "advancements.pc_crusher.landmarks.tutorial.title": "Tutorial (Fort)",
+  "advancements.pc_crusher.landmarks.tutorial.description": "Look at the fort and touch one of its blocks.",
+  "advancements.pc_crusher.landmarks.maze.title": "Stage 1 (Maze)",
+  "advancements.pc_crusher.landmarks.maze.description": "Look at the maze and touch one of its blocks.",
+  "advancements.pc_crusher.landmarks.temple.title": "Stage 2 (Temple)",
+  "advancements.pc_crusher.landmarks.temple.description": "Look at the temple and touch one of its blocks.",
+  "advancements.pc_crusher.landmarks.cave.title": "Stage 3 (Cave)",
+  "advancements.pc_crusher.landmarks.cave.description": "Look at either cave and touch a block in that same cave."
+}

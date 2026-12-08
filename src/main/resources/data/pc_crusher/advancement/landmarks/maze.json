@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:deepslate_bricks"
+    },
+    "title": {
+      "translate": "advancements.pc_crusher.landmarks.maze.title"
+    },
+    "description": {
+      "translate": "advancements.pc_crusher.landmarks.maze.description"
+    }
+  },
+  "parent": "pc_crusher:landmarks/root",
+  "criteria": {
+    "seen_meikyuu": {
+      "trigger": "minecraft:impossible"
+    },
+    "contact": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "seen_meikyuu"
+    ],
+    [
+      "contact"
+    ]
+  ]
+}

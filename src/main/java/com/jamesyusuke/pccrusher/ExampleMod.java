@@ -2,6 +2,7 @@ package com.jamesyusuke.pccrusher;
 
 import org.slf4j.Logger;
 
+import com.jamesyusuke.pccrusher.island.SpawnIsland;
 import com.mojang.logging.LogUtils;
 
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -66,6 +67,8 @@ public class ExampleMod {
     // The constructor for the mod class is the first code that is run when your mod is loaded.
     // FML will recognize some parameter types like IEventBus or ModContainer and pass them in automatically.
     public ExampleMod(IEventBus modEventBus, ModContainer modContainer) {
+        SpawnIsland.register(modEventBus);
+
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);
 

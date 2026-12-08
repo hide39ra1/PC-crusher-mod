@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:smooth_sandstone"
+    },
+    "title": {
+      "translate": "advancements.pc_crusher.landmarks.temple.title"
+    },
+    "description": {
+      "translate": "advancements.pc_crusher.landmarks.temple.description"
+    }
+  },
+  "parent": "pc_crusher:landmarks/root",
+  "criteria": {
+    "seen_sinndenn": {
+      "trigger": "minecraft:impossible"
+    },
+    "contact": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "seen_sinndenn"
+    ],
+    [
+      "contact"
+    ]
+  ]
+}

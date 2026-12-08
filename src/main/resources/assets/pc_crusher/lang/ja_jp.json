@@ -1,0 +1,12 @@
+{
+  "advancements.pc_crusher.landmarks.root.title": "浮島の探索",
+  "advancements.pc_crusher.landmarks.root.description": "浮島にある構造物を探索しよう。",
+  "advancements.pc_crusher.landmarks.tutorial.title": "チュートリアル（砦）",
+  "advancements.pc_crusher.landmarks.tutorial.description": "砦を見つけて、そのブロックに触れる。",
+  "advancements.pc_crusher.landmarks.maze.title": "序盤1（迷宮）",
+  "advancements.pc_crusher.landmarks.maze.description": "迷宮を見つけて、そのブロックに触れる。",
+  "advancements.pc_crusher.landmarks.temple.title": "序盤2（神殿）",
+  "advancements.pc_crusher.landmarks.temple.description": "神殿を見つけて、そのブロックに触れる。",
+  "advancements.pc_crusher.landmarks.cave.title": "序盤3（洞窟）",
+  "advancements.pc_crusher.landmarks.cave.description": "どちらかの洞窟を見つけて、その洞窟のブロックに触れる。"
+}

@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:stone_bricks"
+    },
+    "title": {
+      "translate": "advancements.pc_crusher.landmarks.tutorial.title"
+    },
+    "description": {
+      "translate": "advancements.pc_crusher.landmarks.tutorial.description"
+    }
+  },
+  "parent": "pc_crusher:landmarks/root",
+  "criteria": {
+    "seen_toride": {
+      "trigger": "minecraft:impossible"
+    },
+    "contact": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "seen_toride"
+    ],
+    [
+      "contact"
+    ]
+  ]
+}
